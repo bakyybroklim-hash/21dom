@@ -1,0 +1,58 @@
+body {
+      font-family: Arial, sans-serif;
+      padding: 30px;
+    }
+
+    #box {
+      width: 250px;
+      height: 150px;
+      background-color: rgb(249, 245, 4);
+      margin-bottom: 15px;
+      border-radius: 15px; /* тоголок бурч */
+       cursor:cell;
+      transform:0.10s;
+    }
+
+    
+    #box1{
+      width: 150px;
+      height: 150px;
+      background-color: rgb(52, 250, 2);
+      margin-bottom: 15px;
+      border-radius: 15px; /* тоголок бурч */
+      cursor: pointer;
+      transform:0.10s;
+    }
+
+    button {
+      padding: 8px 15px;
+      margin-right: 5px;
+    }
+     #box2 {
+      width: 150px;
+      height: 150px;
+      background-color: rgb(57, 4, 246);
+      margin-bottom: 15px;
+      border-radius: 50%; /* тоголок бурч */
+      cursor:all-scroll;
+      transform:0.10s;
+    }
+
+    button {
+      padding: 8px 15px;
+      margin-right: 5px;
+    }
+     #box3 {
+      width: 300px;
+      height: 200px;
+      border-radius: 20px;
+      background-image: url("https://picsum.photos/300/300?1");
+      background-size: cover;
+      background-position: center;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+.rty1{
+    display: flex;
+    justify-content: space-between;
+}
